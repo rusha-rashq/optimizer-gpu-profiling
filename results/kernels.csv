@@ -1,0 +1,245 @@
+config,kernel,count,ms,share
+adam_foreach@512,Optimizer.step#Adam.step,1,0.404,0.5653
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,0.0717,0.1003
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0532,0.0745
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0484,0.0677
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0391,0.0547
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,0.0381,0.0533
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0375,0.0524
+adam_foreach@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0227,0.0317
+adam_fused@512,Optimizer.step#Adam.step,1,0.2032,0.6209
+adam_fused@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::FusedOptimizerTenso,1,0.1213,0.3705
+adam_fused@512,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0028,0.0085
+muon_fp32_ref@512,volta_sgemm_128x64_nn,40,2.0617,0.5214
+muon_fp32_ref@512,volta_sgemm_128x64_tn,20,1.1784,0.298
+muon_fp32_ref@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",56,0.3311,0.0837
+muon_fp32_ref@512,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",68,0.3137,0.0793
+muon_fp32_ref@512,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.044,0.0111
+muon_fp32_ref@512,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.019,0.0048
+muon_fp32_ref@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0062,0.0016
+muon_fp32_fused@512,volta_sgemm_128x64_nn,40,2.0784,0.607
+muon_fp32_fused@512,volta_sgemm_128x64_tn,20,1.1554,0.3374
+muon_fp32_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.0914,0.0267
+muon_fp32_fused@512,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.0409,0.0119
+muon_fp32_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.0341,0.01
+muon_fp32_fused@512,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.0186,0.0054
+muon_fp32_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0053,0.0015
+muon_fp32_fused_batched@512,volta_sgemm_128x64_nn,10,1.9506,0.614
+muon_fp32_fused_batched@512,volta_sgemm_128x64_tn,5,1.015,0.3195
+muon_fp32_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.093,0.0293
+muon_fp32_fused_batched@512,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.0361,0.0114
+muon_fp32_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.0344,0.0108
+muon_fp32_fused_batched@512,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.0314,0.0099
+muon_fp32_fused_batched@512,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",1,0.0149,0.0047
+muon_fp32_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",1,0.0017,0.0005
+muon_fp16_fused@512,turing_fp16_s1688gemm_fp16_128x64_sliced1x2_ldg8_f2f_nn,40,0.5625,0.5208
+muon_fp16_fused@512,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_tn,20,0.2896,0.2681
+muon_fp16_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.0921,0.0853
+muon_fp16_fused@512,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.0412,0.0381
+muon_fp16_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.0339,0.0314
+muon_fp16_fused@512,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,4,0.0283,0.0262
+muon_fp16_fused@512,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.0183,0.0169
+muon_fp16_fused@512,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",4,0.0092,0.0085
+muon_fp16_fused_batched@512,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_stages_32x1_nn,10,0.4,0.4684
+muon_fp16_fused_batched@512,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_stages_32x1_tn,5,0.1951,0.2284
+muon_fp16_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.0933,0.1093
+muon_fp16_fused_batched@512,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.0359,0.042
+muon_fp16_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.0341,0.04
+muon_fp16_fused_batched@512,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.0311,0.0364
+muon_fp16_fused_batched@512,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,1,0.0272,0.0319
+muon_fp16_fused_batched@512,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",1,0.0205,0.024
+shampoo_root@512,"void sytrd4_gpu<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>::data",96,25.356,0.5471
+shampoo_root@512,"void sytrd4_cta<sytrd_params<float, 16, 32, 128, 32, 0, 1, 2>, 1>(int, sytrd_params<float, 16, 32, 128, 32, 0, 1, 2>::da",8,4.4223,0.0954
+shampoo_root@512,volta_sgemm_128x64_lower_nt,192,1.4529,0.0313
+shampoo_root@512,"void laed2_par<stedc_params_<float2, float, 8, 512, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 512, 128",8,1.3253,0.0286
+shampoo_root@512,"void laed4_par<stedc_params_<float2, float, 8, 512, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 512, 128",8,1.2657,0.0273
+shampoo_root@512,"void laed3_epi2<stedc_params_<float2, float, 8, 512, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 512, 12",8,1.1103,0.024
+shampoo_root@512,"void laed4_par<stedc_params_<float2, float, 8, 256, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 256, 128",8,0.9369,0.0202
+shampoo_root@512,"void laed4_par<stedc_params_<float2, float, 8, 128, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 128, 128",8,0.8498,0.0183
+shampoo_cheap@512,volta_sgemm_128x64_nn,8,0.4442,0.4671
+shampoo_cheap@512,volta_sgemm_128x64_tn,4,0.2463,0.259
+shampoo_cheap@512,volta_sgemm_128x64_nt,4,0.2197,0.2311
+shampoo_cheap@512,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",8,0.0407,0.0428
+adam_foreach@1024,Optimizer.step#Adam.step,1,1.2808,0.501
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,0.2764,0.1081
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.211,0.0825
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.2051,0.0802
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.1488,0.0582
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.1449,0.0567
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.1448,0.0566
+adam_foreach@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,0.1447,0.0566
+adam_fused@1024,Optimizer.step#Adam.step,1,0.5835,0.5286
+adam_fused@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::FusedOptimizerTenso,1,0.5178,0.469
+adam_fused@1024,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0027,0.0024
+muon_fp32_ref@1024,volta_sgemm_128x64_nn,40,15.1977,0.5353
+muon_fp32_ref@1024,volta_sgemm_128x64_tn,20,8.1505,0.2871
+muon_fp32_ref@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",56,2.5405,0.0895
+muon_fp32_ref@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",68,2.2591,0.0796
+muon_fp32_ref@1024,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.1266,0.0045
+muon_fp32_ref@1024,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.1089,0.0038
+muon_fp32_ref@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0071,0.0003
+muon_fp32_fused@1024,volta_sgemm_128x64_nn,40,16.1692,0.6286
+muon_fp32_fused@1024,volta_sgemm_128x64_tn,20,8.7275,0.3393
+muon_fp32_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.4404,0.0171
+muon_fp32_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.1409,0.0055
+muon_fp32_fused@1024,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.1306,0.0051
+muon_fp32_fused@1024,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.1067,0.0041
+muon_fp32_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0076,0.0003
+muon_fp32_fused_batched@1024,volta_sgemm_128x64_nn,10,15.4107,0.6235
+muon_fp32_fused_batched@1024,volta_sgemm_128x64_tn,5,8.3748,0.3388
+muon_fp32_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.436,0.0176
+muon_fp32_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.1414,0.0057
+muon_fp32_fused_batched@1024,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.1397,0.0057
+muon_fp32_fused_batched@1024,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.135,0.0055
+muon_fp32_fused_batched@1024,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",1,0.0783,0.0032
+muon_fp32_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",1,0.0025,0.0001
+muon_fp16_fused@1024,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_nn,40,3.2761,0.5477
+muon_fp16_fused@1024,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_tn,20,1.6654,0.2784
+muon_fp16_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.4409,0.0737
+muon_fp16_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.1425,0.0238
+muon_fp16_fused@1024,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.1321,0.0221
+muon_fp16_fused@1024,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,4,0.122,0.0204
+muon_fp16_fused@1024,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.1134,0.019
+muon_fp16_fused@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",4,0.0812,0.0136
+muon_fp16_fused_batched@1024,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_stages_32x1_nn,10,3.6426,0.5411
+muon_fp16_fused_batched@1024,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_stages_32x1_tn,5,1.9033,0.2828
+muon_fp16_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,0.4438,0.0659
+muon_fp16_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.1451,0.0216
+muon_fp16_fused_batched@1024,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.1397,0.0208
+muon_fp16_fused_batched@1024,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.1383,0.0205
+muon_fp16_fused_batched@1024,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,1,0.1334,0.0198
+muon_fp16_fused_batched@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",1,0.1018,0.0151
+shampoo_root@1024,"void sytrd4_gpu<sytrd_params<float, 32, 8, 1024, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 1024, 32, 16, 1, 2>::da",128,70.3863,0.444
+shampoo_root@1024,"void sytrd4_gpu<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>::data",96,26.5034,0.1672
+shampoo_root@1024,volta_sgemm_128x64_nn,80,5.9453,0.0375
+shampoo_root@1024,"void laed4_par<stedc_params_<float2, float, 8, 512, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 512, 128",16,5.9438,0.0375
+shampoo_root@1024,volta_sgemm_128x64_lower_nt,448,4.9244,0.0311
+shampoo_root@1024,"void transpose<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>, 128, 1, 1>(int, int, sytrd_params<float, 32, 8, 512, 32, 1",216,4.7953,0.0302
+shampoo_root@1024,"void sytrd4_cta<sytrd_params<float, 16, 32, 128, 32, 0, 1, 2>, 1>(int, sytrd_params<float, 16, 32, 128, 32, 0, 1, 2>::da",8,4.6172,0.0291
+shampoo_root@1024,"void laed2_par<stedc_params_<float2, float, 8, 1024, 128> >(int, int, int, int*, stedc_params_<float2, float, 8, 1024, 1",8,4.1213,0.026
+shampoo_cheap@1024,volta_sgemm_128x64_nn,8,3.3814,0.4773
+shampoo_cheap@1024,volta_sgemm_128x64_tn,4,1.8478,0.2608
+shampoo_cheap@1024,volta_sgemm_128x64_nt,4,1.6357,0.2309
+shampoo_cheap@1024,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",8,0.2202,0.0311
+adam_foreach@2048,Optimizer.step#Adam.step,1,5.0604,0.5003
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,1.0815,0.1069
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.8298,0.082
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.819,0.081
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.5845,0.0578
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.5841,0.0577
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,0.581,0.0574
+adam_foreach@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.5745,0.0568
+adam_fused@2048,Optimizer.step#Adam.step,1,2.1292,0.509
+adam_fused@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::FusedOptimizerTenso,1,2.0514,0.4904
+adam_fused@2048,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0028,0.0007
+muon_fp32_ref@2048,volta_sgemm_128x64_nn,40,187.9521,0.6128
+muon_fp32_ref@2048,volta_sgemm_128x64_tn,20,99.0244,0.3228
+muon_fp32_ref@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",56,9.8649,0.0322
+muon_fp32_ref@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",68,8.9952,0.0293
+muon_fp32_ref@2048,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.5602,0.0018
+muon_fp32_ref@2048,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.3189,0.001
+muon_fp32_ref@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0117,0.0
+muon_fp32_fused@2048,volta_sgemm_128x64_nn,40,196.7852,0.6447
+muon_fp32_fused@2048,volta_sgemm_128x64_tn,20,105.3283,0.345
+muon_fp32_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,1.6802,0.0055
+muon_fp32_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.5734,0.0019
+muon_fp32_fused@2048,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.5605,0.0018
+muon_fp32_fused@2048,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.3147,0.001
+muon_fp32_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.013,0.0
+muon_fp32_fused_batched@2048,volta_sgemm_128x64_nn,10,201.2262,0.654
+muon_fp32_fused_batched@2048,volta_sgemm_128x64_tn,5,102.8093,0.3342
+muon_fp32_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,1.6752,0.0054
+muon_fp32_fused_batched@2048,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.5698,0.0019
+muon_fp32_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.5695,0.0019
+muon_fp32_fused_batched@2048,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.5487,0.0018
+muon_fp32_fused_batched@2048,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",1,0.2615,0.0009
+muon_fp32_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",1,0.0024,0.0
+muon_fp16_fused@2048,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_nn,40,20.8677,0.5968
+muon_fp16_fused@2048,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_tn,20,10.0818,0.2883
+muon_fp16_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,1.6837,0.0482
+muon_fp16_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.5733,0.0164
+muon_fp16_fused@2048,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,0.5366,0.0153
+muon_fp16_fused@2048,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,4,0.4919,0.0141
+muon_fp16_fused@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",4,0.4137,0.0118
+muon_fp16_fused@2048,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,0.3076,0.0088
+muon_fp16_fused_batched@2048,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_nn,10,14.8957,0.547
+muon_fp16_fused_batched@2048,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_tn,5,7.8054,0.2866
+muon_fp16_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,1.6984,0.0624
+muon_fp16_fused_batched@2048,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,0.5751,0.0211
+muon_fp16_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,0.5734,0.0211
+muon_fp16_fused_batched@2048,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,0.5516,0.0203
+muon_fp16_fused_batched@2048,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,1,0.4651,0.0171
+muon_fp16_fused_batched@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",1,0.4062,0.0149
+shampoo_root@2048,"void sytrd4_gpu<sytrd_params<float, 32, 8, 2048, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 2048, 32, 16, 1, 2>::da",256,500.3029,0.5281
+shampoo_root@2048,"void sytrd4_gpu<sytrd_params<float, 32, 8, 1024, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 1024, 32, 16, 1, 2>::da",128,98.3885,0.1039
+shampoo_root@2048,"void transpose<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>, 128, 1, 1>(int, int, sytrd_params<float, 32, 8, 512, 32, 1",472,53.2227,0.0562
+shampoo_root@2048,volta_sgemm_128x64_nn,296,50.3428,0.0531
+shampoo_root@2048,"void sytrd4_gpu<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>::data",96,35.4503,0.0374
+shampoo_root@2048,volta_sgemm_128x64_lower_nt,960,33.4136,0.0353
+shampoo_root@2048,volta_sgemm_128x64_nt,12,31.866,0.0336
+shampoo_root@2048,volta_sgemm_128x64_tn,180,30.2245,0.0319
+shampoo_cheap@2048,volta_sgemm_128x64_nn,8,29.8901,0.5062
+shampoo_cheap@2048,volta_sgemm_128x64_nt,4,14.1924,0.2404
+shampoo_cheap@2048,volta_sgemm_128x64_tn,4,14.1318,0.2393
+shampoo_cheap@2048,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",8,0.8332,0.0141
+adam_foreach@4096,Optimizer.step#Adam.step,1,20.1138,0.5001
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,4.2774,0.1063
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,3.272,0.0814
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,3.2685,0.0813
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,2.3369,0.0581
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListScalarLis,1,2.3255,0.0578
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,2.3193,0.0577
+adam_foreach@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,2.3066,0.0574
+adam_fused@4096,Optimizer.step#Adam.step,1,8.335,0.5024
+adam_fused@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::FusedOptimizerTenso,1,8.2529,0.4974
+adam_fused@4096,void at::native::(anonymous namespace)::multi_tensor_apply_kernel<at::native::(anonymous namespace)::TensorListMetadata<,1,0.0029,0.0002
+muon_fp32_ref@4096,volta_sgemm_128x64_nn,40,1678.2042,0.6466
+muon_fp32_ref@4096,volta_sgemm_128x128_tn,20,838.7013,0.3232
+muon_fp32_ref@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",56,39.0074,0.015
+muon_fp32_ref@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",68,35.9346,0.0138
+muon_fp32_ref@4096,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,2.3048,0.0009
+muon_fp32_ref@4096,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,1.0686,0.0004
+muon_fp32_ref@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.0124,0.0
+muon_fp32_fused@4096,volta_sgemm_128x64_nn,40,1610.546,0.6604
+muon_fp32_fused@4096,volta_sgemm_128x128_tn,20,815.783,0.3345
+muon_fp32_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,6.6286,0.0027
+muon_fp32_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,2.2972,0.0009
+muon_fp32_fused@4096,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,2.2821,0.0009
+muon_fp32_fused@4096,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,1.0416,0.0004
+muon_fp32_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",4,0.012,0.0
+muon_fp32_fused_batched@4096,volta_sgemm_128x64_nn,10,1878.5045,0.5858
+muon_fp32_fused_batched@4096,volta_sgemm_128x64_tn,5,1313.8596,0.4097
+muon_fp32_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,6.5749,0.0021
+muon_fp32_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,2.2553,0.0007
+muon_fp32_fused_batched@4096,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,2.2471,0.0007
+muon_fp32_fused_batched@4096,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,2.1996,0.0007
+muon_fp32_fused_batched@4096,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",1,0.9971,0.0003
+muon_fp32_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnSelf_add<float>, std::array<char*, 2ul>, fals",1,0.0028,0.0
+muon_fp16_fused@4096,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_nn,40,272.1644,0.6413
+muon_fp16_fused@4096,turing_fp16_s1688gemm_fp16_128x128_ldg8_f2f_tn,20,135.4902,0.3192
+muon_fp16_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,6.6268,0.0156
+muon_fp16_fused@4096,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,4,2.7279,0.0064
+muon_fp16_fused@4096,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",4,2.4218,0.0057
+muon_fp16_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,2.2823,0.0054
+muon_fp16_fused@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",4,1.6076,0.0038
+muon_fp16_fused@4096,"void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float, true>, un",4,1.0799,0.0025
+muon_fp16_fused_batched@4096,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_nn,10,350.27,0.6663
+muon_fp16_fused_batched@4096,turing_fp16_s1688gemm_fp16_256x128_ldg8_f2f_stages_32x1_tn,5,156.3207,0.2974
+muon_fp16_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",16,6.5833,0.0125
+muon_fp16_fused_batched@4096,void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:,1,3.1032,0.0059
+muon_fp16_fused_batched@4096,"void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",1,2.3158,0.0044
+muon_fp16_fused_batched@4096,void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>,1,2.2515,0.0043
+muon_fp16_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",8,2.2452,0.0043
+muon_fp16_fused_batched@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::float16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda",1,1.5864,0.003
+shampoo_root@4096,"void sytrd4_gpu<sytrd_params<float, 32, 8, 4096, 64, 4, 1, 2> >(int, sytrd_params<float, 32, 8, 4096, 64, 4, 1, 2>::data",128,2117.8029,0.3508
+shampoo_root@4096,"void sytrd4_gpu<sytrd_params<float, 32, 8, 3072, 64, 8, 1, 2> >(int, sytrd_params<float, 32, 8, 3072, 64, 8, 1, 2>::data",128,1173.494,0.1944
+shampoo_root@4096,volta_sgemm_128x64_nn,624,530.1924,0.0878
+shampoo_root@4096,volta_sgemm_128x128_nt,12,519.9228,0.0861
+shampoo_root@4096,"void sytrd4_gpu<sytrd_params<float, 32, 8, 2048, 32, 16, 1, 2> >(int, sytrd_params<float, 32, 8, 2048, 32, 16, 1, 2>::da",256,504.8347,0.0836
+shampoo_root@4096,"void transpose<sytrd_params<float, 32, 8, 512, 32, 16, 1, 2>, 128, 1, 1>(int, int, sytrd_params<float, 32, 8, 512, 32, 1",728,269.0101,0.0446
+shampoo_root@4096,volta_sgemm_128x128_tn,20,161.6746,0.0268
+shampoo_root@4096,volta_sgemm_128x64_tn,416,139.0247,0.023
+shampoo_cheap@4096,volta_sgemm_128x64_nn,8,303.8818,0.4966
+shampoo_cheap@4096,volta_sgemm_128x128_tn,4,156.0037,0.2549
+shampoo_cheap@4096,volta_sgemm_128x128_nt,4,148.7991,0.2432
+shampoo_cheap@4096,"void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>, false>(int",8,3.2592,0.0053

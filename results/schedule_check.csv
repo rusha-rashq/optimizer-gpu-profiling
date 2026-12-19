@@ -1,0 +1,2 @@
+dim,k,real_schedule_mean_ms,formula_ms,err_pct,median_of_all_steps_ms
+1024,10,27.976991534233093,27.356018686294554,-2.219584072071176,10.394399642944336
